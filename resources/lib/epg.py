@@ -386,7 +386,7 @@ class Grabber():
                                 if episode_num is None:
                                     episode_num = 1
                                 program["episode-num"] = {"@system": "xmltv_ns", 
-                                    "#text": f"{int(season_num) - 1} . {int(episode_num) - 1} . {(int(part_num) - 1) if part_num else ''}"}
+                                    "#text": f"{int(season_num) - 1}.{ int(episode_num) - 1}.{(int(part_num) - 1) if part_num else ''}"}
 
 
                             # AGE RATING
